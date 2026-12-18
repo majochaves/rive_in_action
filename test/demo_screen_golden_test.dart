@@ -4,7 +4,9 @@ import 'package:rive_in_action/demo_screen.dart';
 import 'package:rive_in_action/main.dart';
 
 void main() {
-  testWidgets('demo screen', (tester) async {
+  // Made on a Mac: other platforms draw text and shadows a little
+  // differently, so CI (Linux) leaves this test out with --exclude-tags.
+  testWidgets('demo screen', tags: ['golden'], (tester) async {
     tester.view
       ..physicalSize = const Size(440, 900)
       ..devicePixelRatio = 1;

@@ -51,7 +51,7 @@ flutter test
 
 - `potion_file_test.dart` runs the real `.riv` file without a widget: it checks every property the widget uses exists, that every `PotionState` is a value of the file's enum, that `done` fires `revealDone` exactly once, and that a splash changes the pixels.
 - `potion_rive_test.dart` checks tests see the still.
-- `demo_screen_golden_test.dart` is a golden of the demo screen.
+- `demo_screen_golden_test.dart` is a golden of the demo screen. It was made on macOS, so CI (Linux) skips it with `--exclude-tags golden`.
 
 ## Learning Rive
 
