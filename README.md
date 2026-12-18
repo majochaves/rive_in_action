@@ -19,7 +19,7 @@ Built with Flutter 3.50 (Dart 3.14) and `rive` 0.14.
 |---|---|
 | `assets/animations/potion.riv` | The Rive file: artboard `Potion` (240 × 240), state machine `Potion`, view model `Potion` |
 | `lib/potion/potion_rive.dart` | The widget: plain parameters in, view model values out |
-| `lib/potion/potion_still.dart` | The same drawing, standing still: shown while loading, if loading fails, in tests and with reduced motion |
+| `lib/potion/potion_still.dart` | The same drawing, standing still, in the chosen colour and level: shown while loading, if loading fails, in tests and with reduced motion |
 | `lib/potion/potion_state.dart` | The Dart enums that match the file's values |
 | `lib/demo_screen.dart` | Controls for every property, and a log of what the file reports back |
 
@@ -61,4 +61,4 @@ flutter test
 
 ## License
 
-The code is MIT (see `LICENSE`). The potion artwork in `assets/` and `lib/potion/potion_still.dart` was made for this talk by María José Chaves and is shared under the same license.
+The code is MIT (see `LICENSE`). The potion artwork in `assets/animations/potion.riv` and `lib/potion/potion_still.dart` was made for this talk by María José Chaves and is shared under the same license.

@@ -98,7 +98,11 @@ class _PotionRiveState extends State<PotionRive> {
 
   @override
   Widget build(BuildContext context) {
-    final still = PotionStill(size: widget.size);
+    final still = PotionStill(
+      size: widget.size,
+      color: widget.color,
+      level: widget.level,
+    );
     if (!_animated) return still;
     return SizedBox.square(
       dimension: widget.size,

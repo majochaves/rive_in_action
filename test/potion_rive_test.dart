@@ -28,6 +28,19 @@ void main() {
     expect(find.byType(RiveWidgetBuilder), findsNothing);
   });
 
+  testWidgets('the still shows the chosen colour and level', (tester) async {
+    await tester.pumpWidget(
+      const PotionRive(
+        state: PotionState.idle,
+        color: PotionColor.teal,
+        level: 0.3,
+      ),
+    );
+    final still = tester.widget<PotionStill>(find.byType(PotionStill));
+    expect(still.color, PotionColor.teal);
+    expect(still.level, 0.3);
+  });
+
   testWidgets('each colour maps to its own number', (tester) async {
     final values = PotionColor.values.map((c) => c.riveValue).toSet();
     expect(values, {0, 1, 2, 3});
